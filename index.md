@@ -24,7 +24,7 @@ Looking forward, I am excited about further innovation in algorithms, edge compu
 
 ## News {#news}
 
-- **[October 2026]** Received the 2026 IEEE Technical Committee on Scalable Computing (TCSC) Outstanding Ph.D. Dissertation Award.
+- **[October 2026]** Received the 2026 IEEE Technical Committee on Scalable Computing (TCSC) Outstanding Ph.D. Dissertation Award. [Award recipients](https://www.ieee-tcsc.org/thesis.php)
 - **[July 2025]** Defended my Ph.D. dissertation.
 - **[April 2025]** Received the 2025 Ralph H. Kummler Distinguished Achievement Award in Graduate Student Research, Wayne State University. [Award recipients](https://engineering.wayne.edu/news/wayne-state-engineering-phd-students-honored-with-kummler-awards-for-research-excellence-66096)
 - **[October 2024]** Panelist at the Michigan Council of Women in Technology Foundation Conference (MICWIC).
