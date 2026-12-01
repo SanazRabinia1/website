@@ -23,7 +23,7 @@ In addition to algorithmic research, I have applied machine learning and deep le
 Looking forward, I am excited about further innovation in algorithms, edge computing, applied machine learning, and AI, with an emphasis on solutions that address theoretical challenges while producing practical impact.
 
 ## News {#news}
-- **[November 2026]** Appointed as an Associate Editor of Concurrency and Computation: Practice and Experience (Wiley).
+- **[November 2026]** Joined the Editorial Board of the Wiley journal Concurrency and Computation: Practice and Experience (CCPE) as an Associate Editor.
 - **[October 2026]** Received the 2026 IEEE Technical Committee on Scalable Computing (TCSC) Outstanding Ph.D. Dissertation Award. [Award recipients](https://www.ieee-tcsc.org/thesis.php)
 - **[July 2025]** Defended my Ph.D. dissertation.
 - **[April 2025]** Received the 2025 Ralph H. Kummler Distinguished Achievement Award in Graduate Student Research, Wayne State University. [Award recipients](https://engineering.wayne.edu/news/wayne-state-engineering-phd-students-honored-with-kummler-awards-for-research-excellence-66096)
