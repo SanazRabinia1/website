@@ -1,5 +1,8 @@
 ## Service
 
+### Editorial Board
+- Associate Editor of the Wiley journal Concurrency and Computation: Practice and Experience (CCPE).
+
 ### Reviewer
 
 - IEEE Transactions on Automation Science and Engineering (T-ASE), 2024.
