@@ -30,7 +30,7 @@ Looking forward, I am excited about further innovation in algorithms, edge compu
 - **[October 2024]** Panelist at the Michigan Council of Women in Technology Foundation Conference (MICWIC).
 - **[October 2024]** Received the 2024 travel award from the National Center for Women & Information Technology (NCWIT).
 - **[September 2024]** Received an ACM Certificate of Recognition as one of the top five posters presented at Tapia 2024 for *Data Sharing-Aware Online Algorithms for Task Allocation in Edge Computing Systems*. [ACM Certificate]({{ '/assets/files/ACM_Sanaz_Rabinia_Haratbar.pdf' | relative_url }})
-- **[September 2024]** Presented my Ph.D. dissertation as a finalist at the CMD-IT/Tapia Conference 2024. [Tapia 2024 Doctoral Consortium](https://tapiaconference.cmd-it.org/attend/schedule/session/?sess=sess107)
+- **[September 2024]** Presented my Ph.D. dissertation as a finalist at the CMD-IT/Tapia Conference 2024.
 - **[June 2024]** My Ph.D. dissertation was selected for the IEEE Women in Services Computing (WISC) Conference Ph.D. Forum Track.
 - **[June 2024]** Received the Graduate Student Professional Travel Award from the Department of Computer Science, Wayne State University.
 - **[May 2024]** Received the 2024 NCWIT AiC Collegiate Award – Honorable Mention. [NCWIT award recipients](https://www.aspirations.org/2024-aic-collegiate-award-recipients)
@@ -38,7 +38,7 @@ Looking forward, I am excited about further innovation in algorithms, edge compu
 - **[May 2024]** Presented my Ph.D. dissertation at the CCGrid 2024 Doctoral Symposium.
 - **[May 2024]** Received a full scholarship to attend the 24th IEEE/ACM International Symposium on Cluster, Cloud, and Internet Computing (CCGrid 2024).
 - **[May 2024]** My Ph.D. dissertation was selected for the ACM/Richard Tapia Conference Doctoral Consortium.
-- **[May 2024]** My paper *Data Sharing-Aware Online Algorithms for Task Allocation in Edge Computing Systems* was selected for the ACM/Richard Tapia Conference Poster Presentation Track. [Poster presentation](https://tapiaconference.cmd-it.org/attend/presentation/?id=post127&sess=sess126)
+- **[May 2024]** My paper *Data Sharing-Aware Online Algorithms for Task Allocation in Edge Computing Systems* was selected for the ACM/Richard Tapia Conference Poster Presentation Track. 
 - **[May 2024]** Received a full scholarship to attend the Tapia 2024 Conference and Doctoral Consortium.
 - **[April 2024]** My Ph.D. dissertation was selected for the CCGrid 2024 Doctoral Symposium.
 - **[April 2024]** Received the Graduate Student Professional Travel Award from the Department of Computer Science, Wayne State University.
